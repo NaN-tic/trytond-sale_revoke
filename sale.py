@@ -191,13 +191,11 @@ class Sale(metaclass=PoolMeta):
 
             with Transaction().set_context(active_model=cls.__name__,
                     active_ids=[sale.id], active_id=sale.id):
-                session_id, _, _ = HandleShipmentException.create()
-                handle_shipment_exception = HandleShipmentException(session_id)
+                handle_shipment_exception = HandleShipmentException()
                 handle_shipment_exception.ask.recreate_moves = []
                 handle_shipment_exception.ask.ignore_moves = pending_moves
                 handle_shipment_exception.ask.domain_moves = pending_moves
                 handle_shipment_exception.transition_handle()
-                HandleShipmentException.delete(session_id)
 
     @classmethod
     def handle_invoices(cls, sales):
@@ -218,13 +216,11 @@ class Sale(metaclass=PoolMeta):
 
             with Transaction().set_context(active_model=cls.__name__,
                     active_ids=[sale.id], active_id=sale.id):
-                session_id, _, _ = HandleInvoiceException.create()
-                handle_invoice_exception = HandleInvoiceException(session_id)
+                handle_invoice_exception = HandleInvoiceException()
                 handle_invoice_exception.ask.recreate_invoices = []
                 handle_invoice_exception.ask.ignore_invoices = pending_invoices
                 handle_invoice_exception.ask.domain_invoices = pending_invoices
                 handle_invoice_exception.transition_handle()
-                HandleInvoiceException.delete(session_id)
 
     @classmethod
     @ModelView.button_action('sale_revoke.act_sale_create_pending_moves_wizard')
