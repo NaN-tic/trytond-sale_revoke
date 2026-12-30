@@ -56,7 +56,7 @@ msgstr "Arreglar vendes en excepció"
 
 msgctxt "view:sale.sale.revoke.start:"
 msgid "Are you sure you want to revoke sales?"
-msgstr "Ets segur que vols anul·lar les vendes?"
+msgstr "Segur que vols anul·lar les vendes?"
 
 msgctxt "wizard_button:sale.sale.revoke,start,end:"
 msgid "Cancel"
@@ -65,3 +65,11 @@ msgstr "Cancel·lar"
 msgctxt "wizard_button:sale.sale.revoke,start,revoke:"
 msgid "Revoke"
 msgstr "Anul·lar"
+
+msgctxt "model:ir.model.button,confirm:sale_revoke_button"
+msgid "Are you sure you want to revoke sales?"
+msgstr "Segur que vols anul·lar les vendes?"
+
+msgctxt "model:sale.sale.revoke.start,string:"
+msgid "Sale Revoke Start"
+msgstr "Inici de l'anul·lació de vendes"
