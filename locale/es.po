@@ -65,3 +65,11 @@ msgstr "Cancelar"
 msgctxt "wizard_button:sale.sale.revoke,start,revoke:"
 msgid "Revoke"
 msgstr "Anular"
+
+msgctxt "model:ir.model.button,confirm:sale_revoke_button"
+msgid "Are you sure you want to revoke sales?"
+msgstr "¿Seguro que desea anular las ventas?"
+
+msgctxt "model:sale.sale.revoke.start,string:"
+msgid "Sale Revoke Start"
+msgstr "Inicio de la anulación de ventas"
